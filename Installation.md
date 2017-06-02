@@ -23,3 +23,8 @@ You can verify it is installed correctly if the scrats command is now available 
         -d, --dataset [json]     JSON encoded string representing an array of data. The test will be re-run for each row in the array with the current row set to a global "state" variable.
         -v, --verbose            Increase log level
 
+The last thing you need is a DEVELOPMENT version of google chrome installed. This is the browser we use to drive the tests. It must be at least version 59 as this has the automation api we use to drive the screen reader.
+
+On debian/buntu systems you can install it with:
+
+    sudo apt-get install google-chrome-unstable
