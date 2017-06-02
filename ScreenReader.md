@@ -104,7 +104,7 @@ Params
 Return
 - string|undefined
 
-## debugPrintTree
+## debugPrintTree (async)
 This function prints debug information about the entire accessibility tree. Use -v to see this debug output on the console.
 Params
 - NodeWrapper node The node which will be examined.
