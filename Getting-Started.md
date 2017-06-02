@@ -17,7 +17,7 @@ Say we wanted to test the website Google. We can write a file named google.featu
         });
     });
 
-We can run the test by invoking the scrats command with the right arguments.
+We can run the test by invoking the scrats command with the right arguments. (If you have installed google-chrome to a non-standard place use the -c argument to specify the location).
 
     $scrats -f google.feature http://www.google.com/
     # Execute test suite: google.feature on site: http://www.google.com/
