@@ -19,9 +19,9 @@ Say we wanted to test the website Google. We can write a file named google.featu
 
 We can run the test by invoking the scrats command with the right arguments.
 
-    scrats -f google.feature http://www.google.com/
+    $scrats -f google.feature http://www.google.com/
     # Execute test suite: google.feature on site: http://www.google.com/
     1..1
     ok 1 - The google search page should have a title
    
- 
+What 
