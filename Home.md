@@ -4,3 +4,4 @@ Scrats is an automated testing framework for testing how well web pages can be u
 
 Expectations can be written in a nice declarative syntax thanks to [Expect.js](https://github.com/Automattic/expect.js) and the test results are reported with the [Test Anything Protocol](https://testanything.org/) so they can be easily hooked into an existing continuous integration workflow.
 
+See [Installation](https://github.com/damyon/scrats/wiki/Installation) and [Getting Started](https://github.com/damyon/scrats/wiki/Getting-Started) for next steps.
