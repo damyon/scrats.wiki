@@ -10,7 +10,7 @@ Say we wanted to test the website Google. We can write a file named google.featu
 
     // google.feature
     describe('Google search page test', function() {
-        it('The google search page should have a title'), async function() {
+        it('The google search page should have a title', async function() {
             var title = await reader.getPageTitle();
 
             expect(title).to.be('Google');
@@ -20,4 +20,8 @@ Say we wanted to test the website Google. We can write a file named google.featu
 We can run the test by invoking the scrats command with the right arguments.
 
     scrats -f google.feature http://www.google.com/
-    
+    # Execute test suite: google.feature on site: http://www.google.com/
+    1..1
+    ok 1 - The google search page should have a title
+   
+ 
