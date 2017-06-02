@@ -29,7 +29,92 @@ This function searches the accessibility tree for the first node matching the se
 
 An example of a search is: { name: /Home/, role: 'link'}
 Params
-- Object containing attribute name/values. 
+- Object attributes containing attribute name/values. 
 Return
 - NodeWrapper|undefined
+
+## existsInPage (async)
+This function searches the accessibility tree for any node matching the search criteria. Will return true or false. Note: regexes are supported for name searches.
+
+An example of a search is: { name: /Home/, role: 'link'}
+Params
+- Object attributes containing attribute name/values. 
+Return
+- boolean
+
+## find
+This function searches the accessibility tree starting from the specified node for any node matching the search criteria. Searches will only match the subtree and will not continue to search the parent nodes. Will return a NodeWrapper or undefined. Note: regexes are supported for name searches.
+
+An example of a search is: { name: /Home/, role: 'link'}
+Params
+- NodeWrapper node The root of the subtree for the search.
+- Object attributes containing attribute name/values. 
+Return
+- NodeWrapper|undefined
+
+## next
+This function scans the accessibility tree sequentially starting from the specified node for any node matching the search criteria. Searches will start by matching on the subtree, but will continue to the parents of the specified node. Will return a NodeWrapper or undefined. Note: regexes are supported for name searches. Note: This function is expensive if there is no match.
+
+An example of a search is: { name: /Home/, role: 'link'}
+Params
+- NodeWrapper node The starting node for the search.
+- Object attributes containing attribute name/values. 
+Return
+- NodeWrapper|undefined
+
+## focus
+This function will shift focus to the specified node.
+Params
+- NodeWrapper node The node which will take the focus.
+Return
+- None
+
+## doDefault (async)
+This function will perform the default action (e.g. click, select) the specified node. Note: It is important to wait for the return of this function as it will wait e.g. for the next page to start responding to the action.
+Params
+- NodeWrapper node The node which will be acted upon.
+Return
+- None
+
+## isFocusable
+This function will test to see if the specified node can receive focus.
+Params
+- NodeWrapper node The node which will be checked.
+Return
+- boolean
+
+## isExpanded
+This function will test to see if the specified node is expanded (e.g. a menu is open).
+Params
+- NodeWrapper node The node which will be checked.
+Return
+- boolean
+
+## isVisible
+This function will test to see if the specified node is visible (e.g. not aria-hidden).
+Params
+- NodeWrapper node The node which will be checked.
+Return
+- boolean
+
+## getAccessibleName
+This function will get the accessible name for the node as determined by the ARIA spec.
+Params
+- NodeWrapper node The node which will be examined.
+Return
+- string|undefined
+
+## debugPrintTree
+This function prints debug information about the entire accessibility tree. Use -v to see this debug output on the console.
+Params
+- NodeWrapper node The node which will be examined.
+Return
+- None
+
+## debugPrintNode
+This function prints some debug information about this accessibility node. Use -v to see this debug output on the console.
+Params
+- NodeWrapper node The node which will be examined.
+Return
+- None
 
