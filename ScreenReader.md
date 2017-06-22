@@ -14,6 +14,7 @@ A note about methods. The ones marked async actually return a Promise - but you 
 This function returns a NodeWrapper representing the node in the accessibility that currently has focus. Will return undefined if no node currently has focus.
 Params
 - None
+
 Return
 - NodeWrapper|undefined
 
@@ -21,6 +22,7 @@ Return
 This function returns the title of the current page. Will return undefined if the page has not defined a title.
 Params
 - None
+
 Return
 - string|undefined
 
@@ -30,6 +32,7 @@ This function searches the accessibility tree for the first node matching the se
 An example of a search is: { name: /Home/, role: 'link'}
 Params
 - Object attributes containing attribute name/values. 
+
 Return
 - NodeWrapper|undefined
 
@@ -39,6 +42,7 @@ This function searches the accessibility tree for any node matching the search c
 An example of a search is: { name: /Home/, role: 'link'}
 Params
 - Object attributes containing attribute name/values. 
+
 Return
 - boolean
 
@@ -49,6 +53,7 @@ An example of a search is: { name: /Home/, role: 'link'}
 Params
 - NodeWrapper node The root of the subtree for the search.
 - Object attributes containing attribute name/values. 
+
 Return
 - NodeWrapper|undefined
 
@@ -59,6 +64,7 @@ An example of a search is: { name: /Home/, role: 'link'}
 Params
 - NodeWrapper node The starting node for the search.
 - Object attributes containing attribute name/values. 
+
 Return
 - NodeWrapper|undefined
 
@@ -66,6 +72,7 @@ Return
 This function will shift focus to the specified node.
 Params
 - NodeWrapper node The node which will take the focus.
+
 Return
 - None
 
@@ -73,6 +80,7 @@ Return
 This function will perform the default action (e.g. click, select) the specified node. Note: It is important to wait for the return of this function as it will wait e.g. for the next page to start responding to the action.
 Params
 - NodeWrapper node The node which will be acted upon.
+
 Return
 - None
 
@@ -80,6 +88,7 @@ Return
 This function will test to see if the specified node can receive focus.
 Params
 - NodeWrapper node The node which will be checked.
+
 Return
 - boolean
 
@@ -87,6 +96,7 @@ Return
 This function will test to see if the specified node is expanded (e.g. a menu is open).
 Params
 - NodeWrapper node The node which will be checked.
+
 Return
 - boolean
 
@@ -94,6 +104,7 @@ Return
 This function will test to see if the specified node is visible (e.g. not aria-hidden).
 Params
 - NodeWrapper node The node which will be checked.
+
 Return
 - boolean
 
@@ -101,6 +112,7 @@ Return
 This function will get the accessible name for the node as determined by the ARIA spec.
 Params
 - NodeWrapper node The node which will be examined.
+
 Return
 - string|undefined
 
@@ -108,6 +120,7 @@ Return
 This function prints debug information about the entire accessibility tree. Use -v to see this debug output on the console.
 Params
 - NodeWrapper node The node which will be examined.
+
 Return
 - None
 
@@ -115,6 +128,7 @@ Return
 This function prints some debug information about this accessibility node. Use -v to see this debug output on the console.
 Params
 - NodeWrapper node The node which will be examined.
+
 Return
 - None
 
