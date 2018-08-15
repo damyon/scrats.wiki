@@ -18,13 +18,13 @@ You can verify it is installed correctly if the scrats command is now available 
 
         -h, --help               output usage information
         -f, --feature <value>    The feature file to run on the url
-        -c, --chrome <value>     Path to the chrome executable to run [/usr/bin/google-chrome]
+        -c, --chrome <value>     Path to the chrome executable to run [/usr/bin/google-chrome-unstable]
         -p, --preflight [value]  Path to a javascript file to pre-load before running tests.
         -d, --dataset [json]     JSON encoded string representing an array of data. The test will be re-run for each row in the array with the current row set to a global "state" variable.
         -v, --verbose            Increase log level
 
-The last thing you need is a current version of google chrome installed. This is the browser we use to drive the tests. It must be at least version 59 as this has the automation api we use to drive the screen reader.
+The last thing you need is a current developer version of google chrome installed. This is the browser we use to drive the tests. It must be at least version 59 as this has the automation api we use to drive the screen reader. It also must be the "unstable" version as this has the developer only automation api we require.
 
 On debian/buntu systems you can install it with:
 
-    sudo apt-get install google-chrome-stable
+    sudo apt-get install google-chrome-unstable
