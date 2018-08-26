@@ -25,6 +25,6 @@ You can verify it is installed correctly if the scrats command is now available 
 
 The last thing you need is a current developer version of google chrome installed. This is the browser we use to drive the tests. It must be at least version 59 as this has the automation api we use to drive the screen reader. It also must be the "unstable" version as this has the developer only automation api we require.
 
-On debian/buntu systems you can install it with:
+On debian/ubuntu systems you can install it with:
 
     sudo apt-get install google-chrome-unstable
